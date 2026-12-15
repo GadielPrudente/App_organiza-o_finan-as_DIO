@@ -91,7 +91,6 @@ IA responsável por:
 
 Permite registrar gastos e conversar naturalmente com o assistente financeiro.
 
-[ilovepdf_merged (5) (3).pdf](https://github.com/user-attachments/files/36400978/ilovepdf_merged.5.3.pdf)
 <img width="1181" height="602" alt="painel" src="https://github.com/user-attachments/assets/5ff043d8-552c-4636-b23d-23f03dc378f9" />
 
 
