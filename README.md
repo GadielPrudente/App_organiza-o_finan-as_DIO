@@ -1,6 +1,3 @@
-[ilovepdf_merged (10).pdf](https://github.com/user-attachments/files/36400979/ilovepdf_merged.10.pdf)<p align="center">
-  <img src="docs/dashboard.png" alt="Agente Financeiro">
-</p>
 
 <h1 align="center">💰 Agente Financeiro</h1>
 
